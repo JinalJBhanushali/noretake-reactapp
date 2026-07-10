@@ -9,6 +9,7 @@ import FormD  from './components/FormD';
 import FormE  from './components/FormE';
 import UserForm from './components/UserForm'
 import OptionPage from './components/OptionPage'; 
+import GetExcelFile from './components/GetExcelFile';
 import React, { useEffect, useRef } from "react";
 
 function App() {
@@ -43,6 +44,7 @@ function App() {
         <Route path="/gopro" element={<FormD />} />
         <Route path="/contact" element={<FormE />} />
         <Route path="/UserForm" element={<UserForm />} />
+        <Route path="/GetExcelFile" element={<GetExcelFile />} />
       </Routes>
     </div>
   );

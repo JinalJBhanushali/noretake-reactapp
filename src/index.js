@@ -9,7 +9,7 @@ import { Toaster } from 'react-hot-toast';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   // <React.StrictMode>
-    <BrowserRouter basename="/NoRetake">
+    <BrowserRouter basename="/">
       <App />
        <Toaster position="top-right" reverseOrder={false} />
     </BrowserRouter>
